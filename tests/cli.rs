@@ -11,5 +11,8 @@ fn cli_help_works() {
         .expect("failed to run the binary");
     assert!(out.status.success());
     let stdout = String::from_utf8_lossy(&out.stdout);
-    assert!(stdout.contains("--help") || stdout.contains("Usage"), "got: {stdout}");
+    assert!(
+        stdout.contains("--help") || stdout.contains("Usage"),
+        "got: {stdout}"
+    );
 }
